@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Footer">
+<defs>
+<linearGradient id="w1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset=".5" stop-color="#db2777"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+<linearGradient id="tt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#a78bfa"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="800 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+</defs>
+<style>
+.c{font-family:'Segoe UI','Noto Sans JP','Hiragino Sans','Yu Gothic',Arial,sans-serif}
+.w1{animation:wv 12s linear infinite}
+.w2{animation:wv 8s linear infinite reverse}
+.w3{animation:wv 18s linear infinite}
+@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-600px)}}
+.hb{animation:hb 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes hb{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+.petal{animation:fall linear infinite}@keyframes fall{0%{transform:translate(0,-40px) rotate(0deg);opacity:0}8%{opacity:.95}90%{opacity:.9}100%{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}.tw{animation:tw ease-in-out infinite}@keyframes tw{0%,100%{opacity:.12}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text class="c" x="600.0" y="52" font-size="26" font-weight="800" letter-spacing="2" text-anchor="middle" fill="url(#tt)">⭐ If you like my work, drop a star!</text>
+<text class="c" x="600.0" y="84" font-size="16" text-anchor="middle" fill="#a78bfa">Mizty Public V 1.0  ·  Mizty Team  ·  Made with ⚡ and 🌸 by MIZTA</text>
+<text class="c" x="600.0" y="108" font-size="12" text-anchor="middle" fill="#8b8fb5">Not affiliated with WhatsApp or Meta.</text>
+<path class="w3" d="M0,138 Q150,116 300,138 T600,138 T900,138 T1200,138 T1500,138 T1800,138 T2100,138 T2400,138 T2700,138 V230 H0 Z" fill="#22d3ee" fill-opacity=".25"/>
+<path class="w2" d="M0,150 Q150,124 300,150 T600,150 T900,150 T1200,150 T1500,150 T1800,150 T2100,150 T2400,150 T2700,150 V230 H0 Z" fill="#f472b6" fill-opacity=".35"/>
+<path class="w1" d="M0,166 Q150,142 300,166 T600,166 T900,166 T1200,166 T1500,166 T1800,166 T2100,166 T2400,166 T2700,166 V230 H0 Z" fill="url(#w1)" fill-opacity=".85"/>
+<text class="c" x="600.0" y="208" font-size="14" letter-spacing="6" text-anchor="middle" fill="#fff" fill-opacity=".9">雷  MIZTY  ·  ANIME SPIRIT. LIGHTNING SPEED.</text>
+<g transform="translate(790,0)"><g class="petal" style="--dx:30px;--dy:260px;animation-duration:8.4s;animation-delay:-1.4s"><g transform="scale(1.29)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(590,0)"><g class="petal" style="--dx:1px;--dy:260px;animation-duration:9.3s;animation-delay:-6.8s"><g transform="scale(1.07)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(47,0)"><g class="petal" style="--dx:84px;--dy:260px;animation-duration:12.7s;animation-delay:-12.5s"><g transform="scale(1.34)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffc8dd"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(353,0)"><g class="petal" style="--dx:-9px;--dy:260px;animation-duration:10.9s;animation-delay:-6.8s"><g transform="scale(0.74)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(77,0)"><g class="petal" style="--dx:81px;--dy:260px;animation-duration:12.2s;animation-delay:-10.3s"><g transform="scale(0.84)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(747,0)"><g class="petal" style="--dx:103px;--dy:260px;animation-duration:7.8s;animation-delay:-5.2s"><g transform="scale(0.78)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(374,0)"><g class="petal" style="--dx:-113px;--dy:260px;animation-duration:8.6s;animation-delay:-1.9s"><g transform="scale(0.72)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(382,0)"><g class="petal" style="--dx:82px;--dy:260px;animation-duration:12.3s;animation-delay:-10.4s"><g transform="scale(0.90)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(228,0)"><g class="petal" style="--dx:-93px;--dy:260px;animation-duration:9.4s;animation-delay:-6.3s"><g transform="scale(1.02)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffc8dd"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+</svg>

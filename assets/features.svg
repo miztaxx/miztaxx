@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" role="img" aria-label="Mizty Public features">
+<defs><linearGradient id="tt" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="reflect"><stop offset="0" stop-color="#c4b5fd"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/><animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1000 0" dur="6s" repeatCount="indefinite"/></linearGradient></defs>
+<style>
+.c{font-family:'Segoe UI','Noto Sans JP','Hiragino Sans','Yu Gothic',Arial,sans-serif}
+.fl{animation:fl 4.5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.petal{animation:fall linear infinite}@keyframes fall{0%{transform:translate(0,-40px) rotate(0deg);opacity:0}8%{opacity:.95}90%{opacity:.9}100%{transform:translate(var(--dx),var(--dy)) rotate(540deg);opacity:0}}.tw{animation:tw ease-in-out infinite}@keyframes tw{0%,100%{opacity:.12}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="440" rx="24" fill="#0a0c1a"/>
+<circle cx="642" cy="135" r="1.5" fill="#fff" class="tw" style="animation-duration:4.4s;animation-delay:-4.7s"/>
+<circle cx="762" cy="338" r="1.7" fill="#fff" class="tw" style="animation-duration:2.1s;animation-delay:-2.3s"/>
+<circle cx="970" cy="132" r="1.4" fill="#fff" class="tw" style="animation-duration:4.7s;animation-delay:-0.6s"/>
+<circle cx="485" cy="131" r="1.1" fill="#fff" class="tw" style="animation-duration:2.3s;animation-delay:-1.2s"/>
+<circle cx="753" cy="115" r="1.1" fill="#fff" class="tw" style="animation-duration:2.5s;animation-delay:-4.3s"/>
+<circle cx="403" cy="86" r="1.5" fill="#fff" class="tw" style="animation-duration:2.2s;animation-delay:-3.1s"/>
+<circle cx="460" cy="69" r="0.8" fill="#fff" class="tw" style="animation-duration:4.9s;animation-delay:-0.0s"/>
+<circle cx="797" cy="115" r="1.8" fill="#fff" class="tw" style="animation-duration:2.5s;animation-delay:-0.8s"/>
+<circle cx="326" cy="106" r="1.2" fill="#fff" class="tw" style="animation-duration:4.0s;animation-delay:-1.0s"/>
+<circle cx="968" cy="358" r="0.8" fill="#fff" class="tw" style="animation-duration:4.9s;animation-delay:-1.9s"/>
+<circle cx="27" cy="189" r="1.1" fill="#fff" class="tw" style="animation-duration:4.8s;animation-delay:-1.3s"/>
+<circle cx="344" cy="159" r="1.6" fill="#fff" class="tw" style="animation-duration:3.8s;animation-delay:-3.0s"/>
+<circle cx="729" cy="178" r="0.7" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:-1.5s"/>
+<circle cx="718" cy="166" r="0.8" fill="#fff" class="tw" style="animation-duration:3.4s;animation-delay:-0.9s"/>
+<circle cx="267" cy="16" r="1.7" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:-2.0s"/>
+<circle cx="567" cy="408" r="1.1" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:-4.2s"/>
+<circle cx="468" cy="28" r="1.4" fill="#fff" class="tw" style="animation-duration:3.9s;animation-delay:-4.8s"/>
+<circle cx="126" cy="391" r="0.9" fill="#fff" class="tw" style="animation-duration:4.5s;animation-delay:-2.3s"/>
+<circle cx="529" cy="186" r="1.7" fill="#fff" class="tw" style="animation-duration:2.8s;animation-delay:-2.3s"/>
+<circle cx="608" cy="388" r="1.5" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:-1.5s"/>
+<circle cx="448" cy="51" r="0.9" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-1.8s"/>
+<circle cx="156" cy="179" r="0.9" fill="#fff" class="tw" style="animation-duration:4.1s;animation-delay:-0.5s"/>
+<circle cx="707" cy="167" r="1.0" fill="#fff" class="tw" style="animation-duration:4.4s;animation-delay:-3.1s"/>
+<circle cx="743" cy="357" r="1.0" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-3.6s"/>
+<circle cx="87" cy="312" r="1.2" fill="#fff" class="tw" style="animation-duration:3.2s;animation-delay:-1.2s"/>
+<circle cx="613" cy="181" r="1.6" fill="#fff" class="tw" style="animation-duration:3.4s;animation-delay:-2.1s"/>
+<circle cx="62" cy="331" r="0.6" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:-4.2s"/>
+<circle cx="138" cy="379" r="1.3" fill="#fff" class="tw" style="animation-duration:2.4s;animation-delay:-4.5s"/>
+<circle cx="428" cy="59" r="0.8" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:-0.3s"/>
+<circle cx="435" cy="155" r="0.8" fill="#fff" class="tw" style="animation-duration:4.8s;animation-delay:-3.1s"/>
+<text class="c" x="500.0" y="52" font-size="28" font-weight="800" letter-spacing="4" text-anchor="middle" fill="url(#tt)">機能  ·  EVERYTHING YOU NEED</text>
+<text class="c" x="500.0" y="84" font-size="15" letter-spacing="3" text-anchor="middle" fill="#c4b5fd">nothing you don't</text>
+<g transform="translate(26,118)"><g class="fl" style="animation-delay:-0.00s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#a78bfa" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#a78bfa" opacity=".8"/><text class="c" x="20" y="52" font-size="30">🎌</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Anime in every chat</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Anime, manga, manhwa,</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">light novels and songs</text></g></g>
+<g transform="translate(268,118)"><g class="fl" style="animation-delay:-0.55s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#facc15" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#facc15" opacity=".8"/><text class="c" x="20" y="52" font-size="30">⚡</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Pair in seconds</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Link with a pairing code</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">or a QR scan</text></g></g>
+<g transform="translate(510,118)"><g class="fl" style="animation-delay:-1.10s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#f472b6" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#f472b6" opacity=".8"/><text class="c" x="20" y="52" font-size="30">🎨</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Sticker studio</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Images, videos, GIFs and</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">even sound stickers</text></g></g>
+<g transform="translate(752,118)"><g class="fl" style="animation-delay:-1.65s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#22d3ee" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#22d3ee" opacity=".8"/><text class="c" x="20" y="52" font-size="30">📥</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Downloads</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">TikTok, FB, GDrive, torrent</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">up to 2.1 GB per file</text></g></g>
+<g transform="translate(26,276)"><g class="fl" style="animation-delay:-2.20s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#4ade80" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#4ade80" opacity=".8"/><text class="c" x="20" y="52" font-size="30">👥</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Group tools</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Tagall, hidetag, kick,</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">promote and settings</text></g></g>
+<g transform="translate(268,276)"><g class="fl" style="animation-delay:-2.75s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#fb923c" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#fb923c" opacity=".8"/><text class="c" x="20" y="52" font-size="30">🧰</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Handy tools</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Profile pics, direct links,</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">channel IDs, job queue</text></g></g>
+<g transform="translate(510,276)"><g class="fl" style="animation-delay:-3.30s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#c084fc" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#c084fc" opacity=".8"/><text class="c" x="20" y="52" font-size="30">🖼️</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">Anime wallpapers</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Free 4K / HD library</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">for phone and PC</text></g></g>
+<g transform="translate(752,276)"><g class="fl" style="animation-delay:-3.85s"><rect width="222" height="140" rx="18" fill="#12142b" stroke="#38bdf8" stroke-opacity=".7"/><rect x="1" y="1" width="220" height="4" rx="2" fill="#38bdf8" opacity=".8"/><text class="c" x="20" y="52" font-size="30">🛠️</text><text class="c" x="20" y="88" font-size="17" font-weight="700" fill="#fff">62 commands</text><text class="c" x="20" y="109" font-size="13" fill="#b4b8d8">Free to use, built in Go</text><text class="c" x="20" y="128" font-size="13" fill="#b4b8d8">send .menu to see all</text></g></g>
+<g transform="translate(178,0)"><g class="petal" style="--dx:74px;--dy:500px;animation-duration:11.1s;animation-delay:-7.1s"><g transform="scale(1.01)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(821,0)"><g class="petal" style="--dx:103px;--dy:500px;animation-duration:11.8s;animation-delay:-6.1s"><g transform="scale(1.03)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(817,0)"><g class="petal" style="--dx:-139px;--dy:500px;animation-duration:7.1s;animation-delay:-6.6s"><g transform="scale(0.98)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffb7d5"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(822,0)"><g class="petal" style="--dx:-22px;--dy:500px;animation-duration:12.5s;animation-delay:-8.7s"><g transform="scale(0.98)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(799,0)"><g class="petal" style="--dx:68px;--dy:500px;animation-duration:10.7s;animation-delay:-0.4s"><g transform="scale(0.91)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ffc8dd"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+<g transform="translate(720,0)"><g class="petal" style="--dx:-81px;--dy:500px;animation-duration:10.9s;animation-delay:-10.2s"><g transform="scale(0.72)"><path d="M0,0 C6,-9 17,-5 13,6 C9,15 -3,11 0,0Z" fill="#ff9ec4"/><path d="M1,1 C4,-4 9,-3 9,2" fill="none" stroke="#ff7fae" stroke-width=".7" opacity=".7"/></g></g></g>
+</svg>

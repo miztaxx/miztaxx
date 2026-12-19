@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-label="Mizty Public quick facts">
+<defs>
+<clipPath id="r"><rect width="1000" height="150" rx="22"/></clipPath>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.c{font-family:'Segoe UI','Noto Sans JP','Hiragino Sans','Yu Gothic',Arial,sans-serif}
+.pop{animation:pop 4s ease-in-out infinite}
+@keyframes pop{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.sw{animation:sw 5s linear infinite}
+@keyframes sw{from{transform:translateX(-300px) skewX(-20deg)}to{transform:translateX(1100px) skewX(-20deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1000" height="150" fill="#0a0c1a"/>
+<g transform="translate(24,24)"><g class="pop" style="animation-delay:0.00s"><rect width="222" height="102" rx="16" fill="#12142b" stroke="#a78bfa" stroke-opacity=".6"/><text class="c" x="111" y="58" font-size="40" font-weight="900" text-anchor="middle" fill="#a78bfa">62</text><text class="c" x="111" y="84" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#9ca3d4">PUBLIC COMMANDS</text></g></g>
+<g transform="translate(266,24)"><g class="pop" style="animation-delay:0.18s"><rect width="222" height="102" rx="16" fill="#12142b" stroke="#22d3ee" stroke-opacity=".6"/><text class="c" x="111" y="58" font-size="40" font-weight="900" text-anchor="middle" fill="#22d3ee">250</text><text class="c" x="111" y="84" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#9ca3d4">BOT SLOTS</text></g></g>
+<g transform="translate(508,24)"><g class="pop" style="animation-delay:0.36s"><rect width="222" height="102" rx="16" fill="#12142b" stroke="#f472b6" stroke-opacity=".6"/><text class="c" x="111" y="58" font-size="40" font-weight="900" text-anchor="middle" fill="#f472b6">2.1 GB</text><text class="c" x="111" y="84" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#9ca3d4">MAX DOWNLOAD</text></g></g>
+<g transform="translate(750,24)"><g class="pop" style="animation-delay:0.54s"><rect width="222" height="102" rx="16" fill="#12142b" stroke="#facc15" stroke-opacity=".6"/><text class="c" x="111" y="58" font-size="40" font-weight="900" text-anchor="middle" fill="#facc15">GO</text><text class="c" x="111" y="84" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle" fill="#9ca3d4">WRITTEN IN</text></g></g>
+<rect class="sw" y="0" width="140" height="150" fill="url(#sh)"/>
+</g>
+</svg>
